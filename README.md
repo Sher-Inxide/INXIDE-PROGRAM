@@ -33,7 +33,7 @@ Languages: [English](./README.md) | [繁體中文](./README.zh-TW.md) | [简体�
   <img src="./src/playable/painter-day.webp" alt="A little painter with a straw hat and a big brush crosses a wooden bridge below a waterfall, paints a trail along a meadow path and wades through tall grass that gives way to her" width="410" />
   <img src="./src/playable/painter-night.webp" alt="In a dark forest the painter draws light at the feet of lantern flowers; they open and glow, and the colours come back round them" width="410" />
   <br />
-  ▶ Films: <a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.0">what is new in v1.1 (75 s)</a> · <a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.1.2">what each AI can do (66 s)</a> · <a href="https://github.com/0x0funky/agent-sprite-forge/releases/tag/v1.0.0">the three games above (1:43)</a>
+  ▶ Films: <a href="https://github.com/Sher-Inxide/INXIDE-PROGRAM?tab=readme-ov-file">what is new in v1.1 (75 s)</a> · <a href="https://github.com/Sher-Inxide/INXIDE-PROGRAM?tab=readme-ov-file">what each AI can do (66 s)</a> · <a href="https://github.com/Sher-Inxide/INXIDE-PROGRAM?tab=readme-ov-file">the three games above (1:43)</a>
 </p>
 
 <p align="center">
